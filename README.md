@@ -5,7 +5,15 @@ A community-driven AI coding assistant for your terminal. Fork of [OpenCode](htt
 ![VibeDuel demo](demo.gif)
 
 ## Installation
-### Quick start
+
+### Windows
+
+```powershell
+irm https://vibeduel.ai/install.ps1 | iex
+vibeduel
+```
+
+### macOS/Linux
 
 ```bash
 curl -fsSL https://vibeduel.ai/install | bash
@@ -23,19 +31,29 @@ bun dev
 
 ## How it works
 
-The difference between VibeDuel and other coding agents like OpenCode is duel mode. In duel mode, two agents work independently side-by-side. When they're done, you vote for the better agent. 
-Vote in duel mode to get credits to spend in single-model mode. Single-model mode is an identical experience to other coding agents. 
-
+The difference between VibeDuel and other coding agents like OpenCode is duel mode. In duel mode, two agents work independently side-by-side. When they're done, you vote for the better agent.
+Vote in duel mode to get credits to spend in single-model mode. Single-model mode is an identical experience to other coding agents.
 
 ### Use single-model mode
-Enter `/models` and pick your favorite model. 
+
+Enter `/models` and pick your favorite model.
 Each request costs **1 credit**.
 
 ### Use duel mode
-Press `shift+tab` or pick `duel` in the model picker. You can switch to duel mode at any time. 
+
+Press `shift+tab` or pick `duel` in the model picker. You can switch to duel mode at any time.
 Each vote gives **50 credits** and goes to the leaderboard.
 
 ## Uninstall
+
+### Windows
+
+```powershell
+irm https://vibeduel.ai/uninstall.ps1 | iex
+```
+
+### macOS/Linux
+
 ```bash
 curl -fsSL https://vibeduel.ai/uninstall | bash
 ```
